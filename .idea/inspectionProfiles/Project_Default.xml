@@ -1,0 +1,23 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="flask" />
+          <option value="gunicorn" />
+          <option value="google-genai" />
+          <option value="google-generativeai" />
+          <option value="chromadb" />
+          <option value="sentence-transformers" />
+          <option value="pymupdf" />
+          <option value="pytesseract" />
+          <option value="Pillow" />
+          <option value="biopython" />
+          <option value="bcrypt" />
+          <option value="python-dotenv" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
