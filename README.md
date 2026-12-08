@@ -9,7 +9,7 @@ Before tech I served 6 years in the Hellenic Army as a Staff Sergeant. I started
 ## The platform
 
 ```mermaid
-flowchart LR
+flowchart TB
     U([User]) --> CF[Cloudflare<br/>DNS · Tunnel · Turnstile]
     CF --> NG[nginx]
 
