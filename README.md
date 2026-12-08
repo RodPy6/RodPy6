@@ -53,7 +53,7 @@ One signed session cookie is shared across all subdomains. Every app checks the 
 **Data:** MariaDB / MySQL · SQLite
 **Security:** bcrypt · Fernet · HMAC · Cloudflare Turnstile · gitleaks
 **Infrastructure:** Ubuntu · nginx · gunicorn · systemd · Cloudflare Tunnel · Google Cloud
-**AI:** Ollama (Qwen 3)
+**AI:** Ollama (Dolphin-Mistral)
 
 ## What's next
 
