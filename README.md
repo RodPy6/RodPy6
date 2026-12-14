@@ -1,4 +1,4 @@
-# Hi, I'm Nikiforos 👋
+# Hi, I'm Nikiforos 👋🏻
 
 Junior Python backend developer from Greece. I build and run **[nikiforos.vip](https://nikiforos.vip)**, a self-hosted platform of Flask apps that share one login, from the code down to the server it runs on.
 
